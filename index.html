@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Privacy Policy – Kids Learning DV</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --purple: #7B2FBE;
+    --purple-light: #9B59D0;
+    --blue: #3B82F6;
+    --pink: #EC4899;
+    --yellow: #F59E0B;
+    --green: #10B981;
+    --bg: #0F0A1E;
+    --card: #1A1035;
+    --card2: #1E1540;
+    --text: #E8E0F5;
+    --text-muted: #9B8EC4;
+    --border: rgba(123,47,190,0.3);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── Animated background ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 50% at 20% 10%, rgba(123,47,190,0.25) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 40% at 80% 80%, rgba(59,130,246,0.2) 0%, transparent 60%),
+      radial-gradient(ellipse 40% 30% at 50% 50%, rgba(236,72,153,0.1) 0%, transparent 60%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ── Floating stars ── */
+  .stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+  }
+  .star {
+    position: absolute;
+    font-size: 1.2rem;
+    animation: floatStar linear infinite;
+    opacity: 0.15;
+  }
+  @keyframes floatStar {
+    0%   { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+    10%  { opacity: 0.2; }
+    90%  { opacity: 0.15; }
+    100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+  }
+
+  /* ── Header ── */
+  header {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 3.5rem 1.5rem 2.5rem;
+    background: linear-gradient(180deg, rgba(123,47,190,0.3) 0%, transparent 100%);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 2rem;
+    padding: 0.6rem 1.4rem 0.6rem 0.8rem;
+    backdrop-filter: blur(10px);
+  }
+
+  .logo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #7B2FBE, #3B82F6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    box-shadow: 0 4px 15px rgba(123,47,190,0.5);
+  }
+
+  .logo-name {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.4rem;
+    background: linear-gradient(90deg, #fff 0%, #C084FC 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  header h1 {
+    font-family: 'Fredoka One', cursive;
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    background: linear-gradient(135deg, #fff 0%, #C084FC 50%, #60A5FA 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+  }
+
+  .header-badges {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1rem;
+  }
+
+  .badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.3rem 0.9rem;
+    border-radius: 100px;
+  }
+  .badge-purple { background: rgba(123,47,190,0.3); border: 1px solid rgba(192,132,252,0.4); color: #C084FC; }
+  .badge-blue   { background: rgba(59,130,246,0.3);  border: 1px solid rgba(96,165,250,0.4);  color: #60A5FA; }
+  .badge-green  { background: rgba(16,185,129,0.3);  border: 1px solid rgba(52,211,153,0.4);  color: #34D399; }
+
+  /* ── Main content ── */
+  main {
+    position: relative;
+    z-index: 10;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+  }
+
+  /* ── Update notice ── */
+  .update-bar {
+    background: linear-gradient(135deg, rgba(245,158,11,0.15), rgba(236,72,153,0.15));
+    border: 1px solid rgba(245,158,11,0.35);
+    border-radius: 12px;
+    padding: 0.9rem 1.2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-size: 0.85rem;
+    color: #FDE68A;
+  }
+
+  /* ── Section cards ── */
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+    transition: border-color 0.3s, transform 0.2s;
+  }
+  .section:hover {
+    border-color: rgba(192,132,252,0.5);
+    transform: translateY(-2px);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.3rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .section-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+  }
+  .icon-purple { background: linear-gradient(135deg, #7B2FBE44, #9B59D044); border: 1px solid #7B2FBE66; }
+  .icon-blue   { background: linear-gradient(135deg, #3B82F644, #60A5FA44); border: 1px solid #3B82F666; }
+  .icon-pink   { background: linear-gradient(135deg, #EC489944, #F472B644); border: 1px solid #EC489966; }
+  .icon-green  { background: linear-gradient(135deg, #10B98144, #34D39944); border: 1px solid #10B98166; }
+  .icon-yellow { background: linear-gradient(135deg, #F59E0B44, #FCD34D44); border: 1px solid #F59E0B66; }
+  .icon-red    { background: linear-gradient(135deg, #EF444444, #F8717144); border: 1px solid #EF444466; }
+  .icon-teal   { background: linear-gradient(135deg, #14B8A644, #2DD4BF44); border: 1px solid #14B8A666; }
+
+  .section-title {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.15rem;
+    color: #fff;
+    flex: 1;
+  }
+
+  .chevron {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    transition: transform 0.3s;
+  }
+  .section.open .chevron { transform: rotate(180deg); }
+
+  .section-body {
+    padding: 1.4rem 1.5rem;
+    display: none;
+    animation: fadeIn 0.25s ease;
+  }
+  .section.open .section-body { display: block; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── Typography within sections ── */
+  .section-body p {
+    font-size: 0.92rem;
+    line-height: 1.75;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+  }
+  .section-body p:last-child { margin-bottom: 0; }
+
+  .section-body ul {
+    list-style: none;
+    margin: 0.5rem 0 1rem;
+  }
+  .section-body ul li {
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: var(--text-muted);
+    padding: 0.3rem 0 0.3rem 1.6rem;
+    position: relative;
+  }
+  .section-body ul li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: #C084FC;
+    font-size: 0.75rem;
+    top: 0.45rem;
+  }
+
+  .section-body h4 {
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #C084FC;
+    margin: 1.2rem 0 0.5rem;
+  }
+
+  .highlight-box {
+    background: rgba(123,47,190,0.15);
+    border: 1px solid rgba(192,132,252,0.25);
+    border-left: 3px solid #C084FC;
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+    margin: 0.8rem 0;
+    font-size: 0.88rem;
+    color: #D8B4FE;
+    line-height: 1.65;
+  }
+
+  .green-box {
+    background: rgba(16,185,129,0.12);
+    border: 1px solid rgba(52,211,153,0.25);
+    border-left: 3px solid #34D399;
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+    margin: 0.8rem 0;
+    font-size: 0.88rem;
+    color: #6EE7B7;
+    line-height: 1.65;
+  }
+
+  /* ── Contact card ── */
+  .contact-card {
+    background: linear-gradient(135deg, rgba(123,47,190,0.2), rgba(59,130,246,0.2));
+    border: 1px solid rgba(192,132,252,0.3);
+    border-radius: 16px;
+    padding: 1.8rem;
+    text-align: center;
+    margin-top: 2.5rem;
+  }
+  .contact-card h3 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.3rem;
+    color: #fff;
+    margin-bottom: 0.4rem;
+  }
+  .contact-card p {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    margin-bottom: 1rem;
+  }
+  .contact-email {
+    display: inline-block;
+    background: rgba(123,47,190,0.3);
+    border: 1px solid rgba(192,132,252,0.4);
+    border-radius: 100px;
+    padding: 0.55rem 1.4rem;
+    color: #C084FC;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .contact-email:hover {
+    background: rgba(123,47,190,0.5);
+    transform: translateY(-2px);
+  }
+
+  /* ── Footer ── */
+  footer {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 0.78rem;
+  }
+  footer span { color: #C084FC; }
+
+  /* ── Expand all button ── */
+  .expand-btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 1.5rem;
+    background: rgba(123,47,190,0.2);
+    border: 1px solid rgba(192,132,252,0.3);
+    border-radius: 12px;
+    padding: 0.8rem;
+    color: #C084FC;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    font-size: 0.88rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    letter-spacing: 0.03em;
+  }
+  .expand-btn:hover { background: rgba(123,47,190,0.35); }
+
+  /* ── TOC summary ── */
+  .toc {
+    background: var(--card2);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.4rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .toc-title {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1rem;
+    color: #C084FC;
+    margin-bottom: 0.8rem;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.4rem 1.5rem;
+  }
+  .toc-item {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+  .toc-item:hover { color: #C084FC; }
+  .toc-num {
+    font-weight: 800;
+    color: #7B2FBE;
+    font-size: 0.7rem;
+    min-width: 18px;
+  }
+</style>
+</head>
+<body>
+
+<!-- Floating stars -->
+<div class="stars" id="stars"></div>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <div class="logo-wrap">
+    <div class="logo-icon">📚</div>
+    <span class="logo-name">Kids Learning DV</span>
+  </div>
+  <h1>Privacy Policy</h1>
+  <div class="header-badges">
+    <span class="badge badge-purple">COPPA Compliant</span>
+    <span class="badge badge-blue">GDPR Aware</span>
+    <span class="badge badge-green">Child Safe</span>
+  </div>
+</header>
+
+<!-- ══ MAIN ══ -->
+<main>
+
+  <!-- Update bar -->
+  <div class="update-bar">
+    📅 <strong>Last Updated:</strong>&nbsp;June 8, 2026 &nbsp;|&nbsp; Effective immediately upon use of the app.
+  </div>
+
+  <!-- Table of contents -->
+  <div class="toc">
+    <div class="toc-title">📋 What's covered in this policy</div>
+    <div class="toc-grid">
+      <div class="toc-item" onclick="openSection(0)"><span class="toc-num">01</span> Information We Collect</div>
+      <div class="toc-item" onclick="openSection(1)"><span class="toc-num">02</span> How We Use Information</div>
+      <div class="toc-item" onclick="openSection(2)"><span class="toc-num">03</span> Children's Privacy (COPPA)</div>
+      <div class="toc-item" onclick="openSection(3)"><span class="toc-num">04</span> Data Storage & Security</div>
+      <div class="toc-item" onclick="openSection(4)"><span class="toc-num">05</span> Third-Party Services</div>
+      <div class="toc-item" onclick="openSection(5)"><span class="toc-num">06</span> Advertising</div>
+      <div class="toc-item" onclick="openSection(6)"><span class="toc-num">07</span> Your Rights & Choices</div>
+      <div class="toc-item" onclick="openSection(7)"><span class="toc-num">08</span> Contact Us</div>
+    </div>
+  </div>
+
+  <!-- Expand all -->
+  <button class="expand-btn" onclick="toggleAll()">▼ Expand All Sections</button>
+
+  <!-- ══ SECTIONS ══ -->
+
+  <!-- 01 -->
+  <div class="section" id="s0">
+    <div class="section-header" onclick="toggle(0)">
+      <div class="section-icon icon-purple">📋</div>
+      <span class="section-title">01 · Information We Collect</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="section-body">
+      <p>Kids Learning DV is designed to be a safe educational experience. We collect minimal information necessary to operate the app.</p>
+
+      <h4>Account Information</h4>
+      <ul>
+        <li>Email address (for account creation and verification)</li>
+        <li>Username / display name chosen by the user</li>
+        <li>Avatar selection (no photos are collected)</li>
+        <li>Password (stored securely — hashed, never plain text)</li>
+      </ul>
+
+      <h4>Learning & Progress Data</h4>
+      <ul>
+        <li>Quiz scores and correct/incorrect answers per subject</li>
+        <li>Stars earned and achievements unlocked</li>
+        <li>Daily learning streaks and session timestamps</li>
+        <li>Subject preference and completion percentages</li>
+      </ul>
+
+      <h4>Technical Data (Automatic)</h4>
+      <ul>
+        <li>Device type and operating system version</li>
+        <li>App version and crash reports (for bug fixing)</li>
+        <li>Language and region settings</li>
+      </ul>
+
+      <div class="green-box">
+        ✅ <strong>We do NOT collect:</strong> real name, phone number, location data, photos, microphone input, contacts, or any sensitive personal information.
+      </div>
+    </div>
+  </div>
+
+  <!-- 02 -->
+  <div class="section" id="s1">
+    <div class="section-header" onclick="toggle(1)">
+      <div class="section-icon icon-blue">🎯</div>
+      <span class="section-title">02 · How We Use Information</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="section-body">
+      <p>We use collected information solely to provide and improve the educational experience:</p>
+      <ul>
+        <li>To create and manage user accounts securely</li>
+        <li>To track learning progress and display achievements</li>
+        <li>To send daily reminder notifications (only if enabled by user)</li>
+        <li>To restore progress if the app is reinstalled</li>
+        <li>To diagnose and fix technical issues and crashes</li>
+        <li>To improve content and learning modules over time</li>
+      </ul>
+      <div class="highlight-box">
+        🔒 We <strong>never</strong> sell, rent, or trade your personal information to third parties for marketing purposes.
+      </div>
+    </div>
+  </div>
+
+  <!-- 03 -->
+  <div class="section" id="s2">
+    <div class="section-header" onclick="toggle(2)">
+      <div class="section-icon icon-pink">👧</div>
+      <span class="section-title">03 · Children's Privacy (COPPA)</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="section-body">
+      <p>Kids Learning DV is an educational app primarily used by children. We take children's privacy extremely seriously and comply fully with the <strong>Children's Online Privacy Protection Act (COPPA)</strong>.</p>
+
+      <h4>Our Commitments</h4>
+      <ul>
+        <li>We do not knowingly collect personal data from children under 13 without verifiable parental consent</li>
+        <li>Account creation is designed to be overseen by a parent or guardian</li>
+        <li>No behavioral advertising is directed at children</li>
+        <li>No social features (chat, messaging, public profiles) are available to children</li>
+        <li>No in-app purchases are required; the coin shop is for cosmetic rewards only</li>
+      </ul>
+
+      <h4>Parental Rights</h4>
+      <ul>
+        <li>Parents may request to review their child's personal data at any time</li>
+        <li>Parents may request deletion of their child's account and all associated data</li>
+        <li>Parents may withdraw consent and have data removed by contacting us</li>
+      </ul>
+
+      <div class="green-box">
+        👨‍👩‍👧 If you believe we have inadvertently collected information from a child under 13 without consent, please contact us immediately and we will delete it promptly.
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 -->
+  <div class="section" id="s3">
+    <div class="section-header" onclick="toggle(3)">
+      <div class="section-icon icon-green">🔐</div>
+      <span class="section-title">04 · Data Storage & Security</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="section-body">
+      <h4>Where Data Is Stored</h4>
+      <ul>
+        <li>Account data is stored securely on <strong>Google Firebase</strong> servers</li>
+        <li>Learning progress is stored locally on your device via encrypted SharedPreferences</li>
+        <li>Firebase data centers are located in the United States and/or European Union</li>
+      </ul>
+
+      <h4>Security Measures</h4>
+      <ul>
+        <li>All data transmitted between the app and our servers is encrypted via HTTPS/TLS</li>
+        <li>Passwords are hashed using Firebase Auth — we never store plain-text passwords</li>
+        <li>Firebase Authentication handles all login security with industry-standard protocols</li>
+        <li>We regularly review and update our security practices</li>
+      </ul>
+
+      <h4>Data Retention</h4>
+      <ul>
+        <li>Account data is retained as long as the account is active</li>
+        <li>Deleted accounts have all associated data removed within 30 days</li>
+        <li>Crash logs are automatically purged after 90 days</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 05 -->
+  <div class="section" id="s4">
+    <div class="section-header" onclick="toggle(4)">
+      <div class="section-icon icon-yellow">🔗</div>
+      <span class="section-title">05 · Third-Party Services</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="section-body">
+      <p>Kids Learning DV uses the following trusted third-party services to power core functionality:</p>
+
+      <h4>Firebase (Google LLC)</h4>
+      <ul>
+        <li><strong>Firebase Authentication</strong> — secure login and account management</li>
+        <li><strong>Firebase Firestore / Realtime DB</strong> — cloud data storage</li>
+        <li>Firebase is governed by Google's Privacy Policy: <em>policies.google.com/privacy</em></li>
+      </ul>
+
+      <h4>Google Sign-In</h4>
+      <ul>
+        <li>Optional Google account login</li>
+        <li>Only basic profile info (name, email, photo) is accessed if used</li>
+      </ul>
+
+      <h4>Google Fonts</h4>
+      <ul>
+        <li>Fredoka and Nunito fonts are loaded from Google Fonts CDN</li>
+        <li>This may log your IP address per Google's standard CDN terms</li>
+      </ul>
+
+      <div class="highlight-box">
+        📌 We carefully select third-party providers that meet high privacy and security standards. We do not integrate advertising networks, analytics platforms that track children, or data brokers.
+      </div>
+    </div>
+  </div>
+
+  <!-- 06 -->
+  <div class="section" id="s5">
+    <div class="section-header" onclick="toggle(5)">
+      <div class="section-icon icon-red">📢</div>
+      <span class="section-title">06 · Advertising</span>
+      <span class="chevron">▼</span>
+    </div>
+    <div class="section-body">
+      <div class="highlight-box">
+        📢 <strong>Current Version:</strong> Kids Learning DV currently has no advertisements. However, future versions of the app <strong>may include third-party ads</strong> to support continued development and free access.
+      </div>
+
+      <h4>Current State</h4>
+      <ul>
+        <li>No ads are shown in the current version of the app</li>
+        <li>The learning experience is clean and distraction-free</li>
+        <li>No advertising SDKs are currently integrated</li>
+      </ul>
+
+      <h4>Future Advertising (If Introduced)</h4>
+      <ul>
+        <li>We may integrate age-appropriate, non-intrusive ads in future versions</li>
+        <li>Any ads shown will comply with COPPA — 
